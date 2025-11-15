@@ -1,0 +1,35 @@
+<style>
+  body {
+    height: 100vh; /* make sure it covers the whole screen */
+    margin: 0;
+    background: linear-gradient(to bottom right, #91032ea9, #ffffffa8, #b80f0f);
+  }
+</style>
+<h1 style="text-decoration: underline; text-align: center;"></h1>
+<p style="text-align: center;font-size: larger;font-weight: bold;">taking <span style="color: red;">FULL</span> advantage of CSS</p>
+<pre style="text-align: center">This page was made using a lot of CSS as you can probably already tell.
+
+<p><b>CSS</b> stands for <b>Cascading Style Sheets as I've mentioned before</b>.</p>
+<p>but what does that <i>actually</i> mean?</p>
+
+<pre>Think of <b>CSS</b> like a <i>style guide</i> or <i>tutorial book</i> that tells your computer how to make a website <i>look good</i>.<br>
+It’s what adds color to buttons, changes fonts, and makes everything less boring. That’s the <b>“Style Sheets”</b> part — it’s just a bunch of rules about style.</pre>
+
+<pre>The word <b>“Cascading”</b> means <i>the order of rules matters</i>.<br>
+If two rules say different things, the browser picks the one that’s more specific or comes last — basically,<br>
+“<i>If two instructions contradict each other, this one wins.</i>”</pre>
+
+These are some examples of CSS
+
+<button style="background-color: blue; color: blueviolet; self-align: left">BLUE BUTTON</button>
+<h2 style="color:red; text-decoration: underline; text-align: center"><i>RED ITALIC UNDERLINED HEADING</i></h2>
+<p style="text-align: right;">TEXT ON THE RIGHT</p>
+
+<pre>
+<p>but now, we have to go back to boring websites to explain JavaScript because making things
+look good is a lot of extra work for me
+</pre>
+</pre>
+<script src="Assets/Scripts/ContentLoader.js"></script>
+<button onclick="loadJavaScript()">Return to boring websites</button>
+<p style="font-wieght: 16px">(I have no idea why the background is bugging here)</p>

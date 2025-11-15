@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600&display=swap" rel="stylesheet">
+
+        <style>
+        /* Create the fade layer */
+        #whiteFade {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: white;
+        z-index: 9999;
+        opacity: 0;
+        transition: opacity 0.8s ease-in;
+        pointer-events: none;
+        }
+
+        </style>
+        <style>
+            body{
+                font-family: 'sans-serif'
+            }
+                .exo-button {
+                font-family: 'Exo 2', sans-serif;
+                font-size: 15px;
+                background-color: #222;   /* dark metallic look */
+                color: #e0e0e0;
+                border: 2px solid #555;   /* sharp edge, no rounding */
+                border-radius: 0;         /* no rounded corners */
+                padding: 6px 12px;        /* compact spacing */
+                letter-spacing: 1px;      /* robotic feel */
+                text-transform: uppercase;
+                cursor: pointer;
+                }
+        </style>
+        <title>How To Make A Website</title>
+        <link rel="icon" type="image/png" href="Assets/Images/Icon.png">
+    </head>
+    <body>
+        <div id="whiteFade"></div>
+        <h1 style="text-decoration: underline;">STRUCTURE</h1>
+        <p style="font-weight: bold; font-size: large;">Use This Basic Structure to make your first html page with JavaScript</p>
+        <pre>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="en"&gt;
+    &lt;head&gt; 
+         [usually some CSS]
+         &lt;title&gt;[page title]&lt;/title&gt;   
+         &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+         &lt;meta charset="UTF-8"&gt;    
+    &lt;/head&gt;
+    &lt;body&gt;
+         [HTML]
+         &lt;script&gt;
+              [place your JS code or link it in here]
+         &lt;/script&gt;
+    &lt;/body&gt;
+    &lt;/html&gt;
+        </pre>
+        <pre>
+            HTML is like the skeleton of a website — it’s what holds everything together.
+            The angle brackets &lt; &gt; are called tags. They tell the browser, like Chrome, Opera, or Edge, what each part of the page does.
+            Every tag usually comes in a pair: one that opens and one that closes it.
+              Example: &lt;p&gt; opens a paragraph, and &lt;/p&gt; closes it.
+            The &lt;head&gt; section is where you put things like CSS (styling), your website’s title, and other settings that the visitor doesn’t actually see on the page.
+            The &lt;body&gt; section is where all the visible stuff goes — text, buttons, pictures, etc.
+            You can also add JavaScript using &lt;script&gt;&lt;/script&gt; — that’s what makes your website interactive.
+            Without JavaScript, your site can still look nice but won’t really do anything.
+            so that's the basic HTML structure and now we can look closer at the tags and other components of HTML.
+        </pre>
+        <h1 style="text-decoration: underline;">HTML</h1>
+        <p style="font-weight: bold; font-size: large;">Learn the tags and components that make a website</p>
+        <pre>
+            These are the most common HTML tags:
+              * &lt;p&gt; — paragraph text
+
+              * &lt;h1&gt; — heading (titles)
+
+              * &lt;button&gt; — clickable button
+
+              * &lt;div&gt; — a container for other elements
+
+              * &lt;script&gt; — JavaScript (makes your page interactive)
+
+              * &lt;style&gt; — CSS (changes colours, fonts, and layout)
+
+            for now, these are all the tags you need to know. Every &lt;tag&gt;&lt;/tag&gt;
+            is an "element" which are just parts of your website. Even though you can't see the JavaScript
+            when you're viewing the website, it's still an element, and that goes for everything in your website
+            including but not limited to tags like &lt;div&gt;, &lt;button&gt;, &lt;style&gt; and even
+            &lt;head&gt; and &lt;body&gt;.
+        </pre>
+
+            <h1 style="text-decoration: underline;">CSS</h1>
+            <p style="font-weight: bold; font-size: large;">Use CSS to make things look pretty</p>
+            <pre>
+                So far, everything's been on the left side of the screen, and the coolest thing we've seen,
+                was underlined text. That's because I haven't been using mush CSS(Cascading Style Sheets) to 
+                make my website look good. Click here to change that ↓
+                                                    <button class="exo-button" onclick="EnhanceGraphics()">I n i t i a t e  a d v a n c e d  g r a p h i c s</button>
+            </pre>
+            <script src="Assets/Scripts/script.js" id="Load new body"></script>
+            <script id="Enhance Graphics">
+                function EnhanceGraphics()
+                {
+                    const fade = document.getElementById('whiteFade');
+                    fade.style.opacity = '1';
+                    setTimeout(() => fade.style.opacity = '0', 800);
+                    console.log('ENHANCED GRAPHICS');
+                      setTimeout(() => {
+                      loadPage()
+                      }, 800);
+                }
+            </script>
+    </body>
